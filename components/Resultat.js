@@ -24,7 +24,19 @@ export function Choix({ elements, onChoisir }) {
   );
 }
 
-export default function Resultat({ resultat, onChoisir }) {
+export function Retour({ onRetour }) {
+  return (
+    <button
+      type="button"
+      onClick={onRetour}
+      className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border-2 border-poste-bleu bg-white font-bold text-poste-bleu active:bg-poste-jaune/30"
+    >
+      <span aria-hidden>‹</span> Retour
+    </button>
+  );
+}
+
+export default function Resultat({ resultat, onChoisir, onRetour }) {
   if (!resultat) {
     return (
       <p className="px-4 py-10 text-center text-slate-500">
@@ -59,6 +71,7 @@ export default function Resultat({ resultat, onChoisir }) {
     const { ville, inconnue } = resultat;
     return (
       <section className="space-y-3">
+        <Retour onRetour={onRetour} />
         {inconnue ? (
           <div className="rounded-xl border-2 border-red-600 bg-red-50 px-4 py-3 text-red-800">
             <p className="text-lg font-bold">Rue non répertoriée</p>
@@ -69,7 +82,7 @@ export default function Resultat({ resultat, onChoisir }) {
         ) : (
           <div className="rounded-xl bg-poste-bleu px-4 py-3 text-white">
             <p className="text-lg font-bold">{ville.nom}</p>
-            <p>Quelle voie ? Dites-la ou touchez-la.</p>
+            <p>Quelle voie ? Touchez-la.</p>
           </div>
         )}
         <Choix elements={ville.voies.map((voie) => ({ ville, voie }))} onChoisir={onChoisir} />
@@ -80,6 +93,7 @@ export default function Resultat({ resultat, onChoisir }) {
   if (resultat.statut === "choix") {
     return (
       <section className="space-y-3">
+        <Retour onRetour={onRetour} />
         <p className="text-lg font-bold text-poste-bleu">Vouliez-vous dire… ?</p>
         <p className="text-sm text-slate-500">Entendu ou saisi : « {resultat.phrase} »</p>
         <Choix elements={resultat.choix} onChoisir={onChoisir} />

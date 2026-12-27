@@ -1,23 +1,27 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
 import lignes from "@/data/tournees.json";
 import { analyser, analyserDictee, grouper, suggerer } from "@/lib/search";
 import { useDictee } from "@/lib/useDictee";
-import Resultat, { Choix } from "./Resultat";
+import { useEffect, useMemo, useState } from "react";
+import Resultat, { Choix, Retour } from "./Resultat";
 
 const villes = grouper(lignes);
-const DUREE_AFFICHAGE = 1000; // ms pendant lesquelles le numéro reste à l'écran
+const DUREE_AFFICHAGE = 1500; // ms pendant lesquelles le numéro reste à l'écran
 
 export default function Recherche() {
   const [saisie, setSaisie] = useState("");
   const [resultat, setResultat] = useState(null);
   const enAttente = resultat?.statut === "voie" ? resultat.ville : null;
 
-  // Micro suspendu pendant l'affichage du numéro et pendant la saisie au clavier.
+  // Micro suspendu pendant l'affichage du numéro, tant qu'un choix est attendu
+  // à l'écran et pendant la saisie au clavier.
   const numeroAffiche = resultat?.statut === "trouve";
+  const choixAttendu =
+    resultat?.statut === "choix" || resultat?.statut === "voie";
   const dictee = useDictee(
-    (alternatives) => setResultat(analyserDictee(villes, alternatives, enAttente)),
-    numeroAffiche || saisie !== ""
+    (alternatives) =>
+      setResultat(analyserDictee(villes, alternatives, enAttente)),
+    numeroAffiche || choixAttendu || saisie !== "",
   );
 
   // Le numéro disparaît après 2 secondes, puis l'écoute reprend.
@@ -34,6 +38,12 @@ export default function Recherche() {
     setSaisie("");
     document.activeElement?.blur(); // referme le clavier
     window.scrollTo(0, 0);
+  }
+
+  function retour() {
+    setResultat(null);
+    setSaisie("");
+    document.activeElement?.blur();
   }
 
   function valider(e) {
@@ -75,25 +85,36 @@ export default function Recherche() {
 
       <main className="flex-1 p-4 pb-44" aria-live="polite">
         {saisie.trim().length >= 2 ? (
-          suggestions.length ? (
-            <Choix elements={suggestions} onChoisir={afficher} />
-          ) : (
-            <p className="py-6 text-center text-slate-500">
-              Aucune suggestion. Validez avec la touche Recherche du clavier.
-            </p>
-          )
+          <div className="space-y-3">
+            <Retour onRetour={retour} />
+            {suggestions.length ? (
+              <Choix elements={suggestions} onChoisir={afficher} />
+            ) : (
+              <p className="py-6 text-center text-slate-500">
+                Aucune suggestion. Validez avec la touche Recherche du clavier.
+              </p>
+            )}
+          </div>
         ) : (
-          <Resultat resultat={resultat} onChoisir={afficher} />
+          <Resultat
+            resultat={resultat}
+            onChoisir={afficher}
+            onRetour={retour}
+          />
         )}
       </main>
 
-      <footer className="pointer-events-none fixed inset-x-0 bottom-0 mx-auto max-w-md bg-gradient-to-t from-fond from-70% to-transparent px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6 text-center">
+      <footer className="pointer-events-none fixed inset-x-0 bottom-0 mx-auto max-w-md border-t border-slate-200 bg-fond px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 text-center">
         <p className="mb-2 min-h-6 text-poste-bleu" role="status">
           {!dictee.disponible
             ? "Dictée non disponible sur ce navigateur."
             : dictee.erreur ||
               dictee.provisoire ||
-              (dictee.ecoute ? "Je vous écoute…" : dictee.actif ? "Micro en pause" : "Micro désactivé")}
+              (dictee.ecoute
+                ? "Je vous écoute…"
+                : dictee.actif
+                  ? "Micro en pause"
+                  : "Micro désactivé")}
         </p>
         <button
           type="button"
@@ -103,11 +124,25 @@ export default function Recherche() {
           aria-pressed={dictee.actif}
           className={`pointer-events-auto inline-flex h-24 w-24 items-center justify-center rounded-full border-4 border-poste-jaune text-white shadow-lg active:scale-95 disabled:opacity-40 ${
             dictee.actif ? "bg-red-600" : "bg-poste-bleu"
-          } ${dictee.ecoute ? "animate-pulse" : ""
-          }`}
+          } ${dictee.ecoute ? "animate-pulse" : ""}`}
         >
-          <svg viewBox="0 0 24 24" className="h-11 w-11" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
-            <rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" />
+          <svg
+            viewBox="0 0 24 24"
+            className="h-11 w-11"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            aria-hidden
+          >
+            <rect
+              x="9"
+              y="3"
+              width="6"
+              height="11"
+              rx="3"
+              fill="currentColor"
+            />
             <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
           </svg>
         </button>
