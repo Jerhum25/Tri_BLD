@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Couleurs La Poste : à ajuster ici selon la charte officielle. */
+@theme {
+  --color-poste-jaune: #ffcc00;
+  --color-poste-bleu: #003da5;
+  --color-fond: #f4f5f8;
+}

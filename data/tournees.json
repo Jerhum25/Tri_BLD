@@ -1,0 +1,387 @@
+[
+  {
+    "ville": "Autechaux",
+    "voie": "",
+    "tournee": "7101"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "rue de l'abrevoir",
+    "tournee": "7102"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "grande rue",
+    "tournee": "7180"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "rue de l'église",
+    "tournee": "7181"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "boulevard de Besançon",
+    "tournee": "7182"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "rue de la douane",
+    "tournee": "7183"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "chemin du moulin",
+    "tournee": "7184"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "rue du moulin",
+    "tournee": "7185"
+  },
+  {
+    "ville": "Baume-les-Dames",
+    "voie": "impasse des lys",
+    "tournee": "7102"
+  },
+  {
+    "ville": "Bretigney-Notre-Dame",
+    "voie": "",
+    "tournee": "7103"
+  },
+  {
+    "ville": "Cusance",
+    "voie": "",
+    "tournee": "7104"
+  },
+  {
+    "ville": "Dammartin-les-Templiers",
+    "voie": "",
+    "tournee": "7105"
+  },
+  {
+    "ville": "Esnans",
+    "voie": "",
+    "tournee": "7106"
+  },
+  {
+    "ville": "Fontenotte",
+    "voie": "",
+    "tournee": "7107"
+  },
+  {
+    "ville": "Fourbanne",
+    "voie": "",
+    "tournee": "7108"
+  },
+  {
+    "ville": "Grosbois",
+    "voie": "",
+    "tournee": "7109"
+  },
+  {
+    "ville": "Guillon-les-Bains",
+    "voie": "",
+    "tournee": "7110"
+  },
+  {
+    "ville": "Hyèvre-Magny",
+    "voie": "",
+    "tournee": "7111"
+  },
+  {
+    "ville": "Hyèvre-Paroisse",
+    "voie": "",
+    "tournee": "7112"
+  },
+  {
+    "ville": "Lomont-sur-Crête",
+    "voie": "",
+    "tournee": "7113"
+  },
+  {
+    "ville": "Luxiol",
+    "voie": "",
+    "tournee": "7114"
+  },
+  {
+    "ville": "Pont-les-Moulins",
+    "voie": "",
+    "tournee": "7115"
+  },
+  {
+    "ville": "Rillans",
+    "voie": "",
+    "tournee": "7116"
+  },
+  {
+    "ville": "Séchin",
+    "voie": "",
+    "tournee": "7117"
+  },
+  {
+    "ville": "Vergranne",
+    "voie": "",
+    "tournee": "7118"
+  },
+  {
+    "ville": "Verne",
+    "voie": "",
+    "tournee": "7119"
+  },
+  {
+    "ville": "Villers-Saint-Martin",
+    "voie": "",
+    "tournee": "7120"
+  },
+  {
+    "ville": "Voillans",
+    "voie": "",
+    "tournee": "7121"
+  },
+  {
+    "ville": "Abbenans",
+    "voie": "",
+    "tournee": "7122"
+  },
+  {
+    "ville": "Anteuil",
+    "voie": "",
+    "tournee": "7123"
+  },
+  {
+    "ville": "Cubrial",
+    "voie": "",
+    "tournee": "7124"
+  },
+  {
+    "ville": "Cubry",
+    "voie": "",
+    "tournee": "7125"
+  },
+  {
+    "ville": "Cuse-et-Adrisans",
+    "voie": "",
+    "tournee": "7126"
+  },
+  {
+    "ville": "Fontenelle-Montby",
+    "voie": "",
+    "tournee": "7127"
+  },
+  {
+    "ville": "Gondenans-les-Moulins",
+    "voie": "",
+    "tournee": "7128"
+  },
+  {
+    "ville": "Gondenans-Montby",
+    "voie": "",
+    "tournee": "7129"
+  },
+  {
+    "ville": "Gouhelans",
+    "voie": "",
+    "tournee": "7130"
+  },
+  {
+    "ville": "Huanne-Montmartin",
+    "voie": "",
+    "tournee": "7131"
+  },
+  {
+    "ville": "Mésandans",
+    "voie": "",
+    "tournee": "7132"
+  },
+  {
+    "ville": "Montussaint",
+    "voie": "",
+    "tournee": "7133"
+  },
+  {
+    "ville": "Nans",
+    "voie": "",
+    "tournee": "7134"
+  },
+  {
+    "ville": "Puessans",
+    "voie": "",
+    "tournee": "7135"
+  },
+  {
+    "ville": "Rognon",
+    "voie": "",
+    "tournee": "7136"
+  },
+  {
+    "ville": "Romain",
+    "voie": "",
+    "tournee": "7137"
+  },
+  {
+    "ville": "Rougemont",
+    "voie": "",
+    "tournee": "7138"
+  },
+  {
+    "ville": "Saint-Georges-Armont",
+    "voie": "",
+    "tournee": "7139"
+  },
+  {
+    "ville": "Tournans",
+    "voie": "",
+    "tournee": "7140"
+  },
+  {
+    "ville": "Trouvans",
+    "voie": "",
+    "tournee": "7141"
+  },
+  {
+    "ville": "Uzelle",
+    "voie": "",
+    "tournee": "7142"
+  },
+  {
+    "ville": "Viéthorey",
+    "voie": "",
+    "tournee": "7143"
+  },
+  {
+    "ville": "Battenans-les-Mines",
+    "voie": "",
+    "tournee": "7144"
+  },
+  {
+    "ville": "Blarians",
+    "voie": "",
+    "tournee": "7145"
+  },
+  {
+    "ville": "Braillans",
+    "voie": "",
+    "tournee": "7146"
+  },
+  {
+    "ville": "Breconchaux",
+    "voie": "",
+    "tournee": "7147"
+  },
+  {
+    "ville": "Cendrey",
+    "voie": "",
+    "tournee": "7148"
+  },
+  {
+    "ville": "Champoux",
+    "voie": "",
+    "tournee": "7149"
+  },
+  {
+    "ville": "Châtillon-Guyotte",
+    "voie": "",
+    "tournee": "7150"
+  },
+  {
+    "ville": "Corcelle-Mieslot",
+    "voie": "",
+    "tournee": "7151"
+  },
+  {
+    "ville": "Flagey-Rigney",
+    "voie": "",
+    "tournee": "7152"
+  },
+  {
+    "ville": "Germondans",
+    "voie": "",
+    "tournee": "7153"
+  },
+  {
+    "ville": "La Bretenière",
+    "voie": "",
+    "tournee": "7154"
+  },
+  {
+    "ville": "La Tour-de-Sçay",
+    "voie": "",
+    "tournee": "7155"
+  },
+  {
+    "ville": "L'Écouvotte",
+    "voie": "",
+    "tournee": "7156"
+  },
+  {
+    "ville": "Le Puy",
+    "voie": "",
+    "tournee": "7157"
+  },
+  {
+    "ville": "Marchaux-Chaudefontaine",
+    "voie": "",
+    "tournee": "7158"
+  },
+  {
+    "ville": "Ollans",
+    "voie": "",
+    "tournee": "7159"
+  },
+  {
+    "ville": "Ougney-Douvot",
+    "voie": "",
+    "tournee": "7160"
+  },
+  {
+    "ville": "Pouligney-Lusans",
+    "voie": "",
+    "tournee": "7161"
+  },
+  {
+    "ville": "Rigney",
+    "voie": "",
+    "tournee": "7162"
+  },
+  {
+    "ville": "Rignosot",
+    "voie": "",
+    "tournee": "7163"
+  },
+  {
+    "ville": "Rougemontot",
+    "voie": "",
+    "tournee": "7164"
+  },
+  {
+    "ville": "Roulans",
+    "voie": "",
+    "tournee": "7165"
+  },
+  {
+    "ville": "Saint-Hilaire",
+    "voie": "",
+    "tournee": "7166"
+  },
+  {
+    "ville": "Val-de-Roulans",
+    "voie": "",
+    "tournee": "7167"
+  },
+  {
+    "ville": "Vennans",
+    "voie": "",
+    "tournee": "7168"
+  },
+  {
+    "ville": "Villers-Grélot",
+    "voie": "",
+    "tournee": "7169"
+  },
+  {
+    "ville": "Laissey",
+    "voie": "",
+    "tournee": "7170"
+  }
+]

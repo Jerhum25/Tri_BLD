@@ -1,0 +1,26 @@
+{
+  "name": "tournees-poste",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "node scripts/import-excel.js",
+    "predev": "npm run import",
+    "dev": "next dev",
+    "prebuild": "npm run import",
+    "build": "next build",
+    "start": "next start",
+    "pretest": "npm run import",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "read-excel-file": "^9.3.32",
+    "tailwindcss": "^4.3.5"
+  }
+}
