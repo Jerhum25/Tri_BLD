@@ -6,7 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import Resultat, { Choix, Retour } from "./Resultat";
 
 const villes = grouper(lignes);
-const DUREE_AFFICHAGE = 1500; // ms pendant lesquelles le numéro reste à l'écran
+const DUREE_AFFICHAGE = 1000; // ms pendant lesquelles le numéro reste à l'écran
 
 export default function Recherche() {
   const [saisie, setSaisie] = useState("");
@@ -64,8 +64,8 @@ export default function Recherche() {
           <input
             value={saisie}
             onChange={(e) => setSaisie(e.target.value)}
-            placeholder="Taper une ville ou une rue"
-            aria-label="Ville ou rue"
+            placeholder="Ville, code postal ou rue"
+            aria-label="Ville, code postal ou rue"
             enterKeyHint="search"
             autoComplete="off"
             className="h-14 w-full rounded-xl border-2 border-poste-bleu bg-white pl-4 pr-14 text-lg outline-none focus:ring-4 focus:ring-poste-bleu/30"
