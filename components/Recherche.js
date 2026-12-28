@@ -1,35 +1,42 @@
 "use client";
+import { useEffect, useMemo, useState } from "react";
 import lignes from "@/data/tournees.json";
 import { analyser, analyserDictee, grouper, suggerer } from "@/lib/search";
 import { useDictee } from "@/lib/useDictee";
-import { useEffect, useMemo, useState } from "react";
+import { useEcranAllume, useReglages, vibrer } from "@/lib/useReglages";
+import Reglages, { BoutonReglages } from "./Reglages";
 import Resultat, { Choix, Retour } from "./Resultat";
 
 const villes = grouper(lignes);
-const DUREE_AFFICHAGE = 1000; // ms pendant lesquelles le numéro reste à l'écran
 
 export default function Recherche() {
   const [saisie, setSaisie] = useState("");
   const [resultat, setResultat] = useState(null);
+  const [reglagesOuverts, setReglagesOuverts] = useState(false);
+  const [reglages, modifierReglages] = useReglages();
+  useEcranAllume(reglages.ecranAllume);
   const enAttente = resultat?.statut === "voie" ? resultat.ville : null;
 
   // Micro suspendu pendant l'affichage du numéro, tant qu'un choix est attendu
-  // à l'écran et pendant la saisie au clavier.
+  // à l'écran, pendant la saisie au clavier et quand les réglages sont ouverts.
   const numeroAffiche = resultat?.statut === "trouve";
-  const choixAttendu =
-    resultat?.statut === "choix" || resultat?.statut === "voie";
+  const choixAttendu = resultat?.statut === "choix" || resultat?.statut === "voie";
   const dictee = useDictee(
-    (alternatives) =>
-      setResultat(analyserDictee(villes, alternatives, enAttente)),
-    numeroAffiche || choixAttendu || saisie !== "",
+    (alternatives) => setResultat(analyserDictee(villes, alternatives, enAttente)),
+    numeroAffiche || choixAttendu || saisie !== "" || reglagesOuverts
   );
 
-  // Le numéro disparaît après 2 secondes, puis l'écoute reprend.
+  // Le numéro disparaît après la durée choisie, puis l'écoute reprend.
   useEffect(() => {
     if (resultat?.statut !== "trouve") return;
-    const minuteur = setTimeout(() => setResultat(null), DUREE_AFFICHAGE);
+    const minuteur = setTimeout(() => setResultat(null), reglages.duree * 1000);
     return () => clearTimeout(minuteur);
-  }, [resultat]);
+  }, [resultat, reglages.duree]);
+
+  // Une vibration par nouveau résultat (pas quand on change le réglage).
+  useEffect(() => {
+    if (reglages.vibrations) vibrer(resultat);
+  }, [resultat]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const suggestions = useMemo(() => suggerer(villes, saisie), [saisie]);
 
@@ -59,7 +66,10 @@ export default function Recherche() {
   return (
     <div className="mx-auto flex min-h-dvh max-w-md flex-col">
       <header className="sticky top-0 z-10 bg-poste-jaune px-4 pb-4 pt-[max(1rem,env(safe-area-inset-top))]">
-        <h1 className="mb-3 text-2xl font-black text-poste-bleu">Tournées</h1>
+        <div className="mb-3 flex items-center justify-between">
+          <h1 className="text-2xl font-black text-poste-bleu">Tournées</h1>
+          <BoutonReglages onClick={() => setReglagesOuverts(true)} />
+        </div>
         <form onSubmit={valider} role="search" className="relative">
           <input
             value={saisie}
@@ -96,13 +106,16 @@ export default function Recherche() {
             )}
           </div>
         ) : (
-          <Resultat
-            resultat={resultat}
-            onChoisir={afficher}
-            onRetour={retour}
-          />
+          <Resultat resultat={resultat} onChoisir={afficher} onRetour={retour} />
         )}
       </main>
+
+      <Reglages
+        ouvert={reglagesOuverts}
+        onFermer={() => setReglagesOuverts(false)}
+        reglages={reglages}
+        onModifier={modifierReglages}
+      />
 
       <footer className="pointer-events-none fixed inset-x-0 bottom-0 mx-auto max-w-md border-t border-slate-200 bg-fond px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 text-center">
         <p className="mb-2 min-h-6 text-poste-bleu" role="status">
@@ -110,11 +123,7 @@ export default function Recherche() {
             ? "Dictée non disponible sur ce navigateur."
             : dictee.erreur ||
               dictee.provisoire ||
-              (dictee.ecoute
-                ? "Je vous écoute…"
-                : dictee.actif
-                  ? "Micro en pause"
-                  : "Micro désactivé")}
+              (dictee.ecoute ? "Je vous écoute…" : dictee.actif ? "Micro en pause" : "Micro désactivé")}
         </p>
         <button
           type="button"
@@ -124,25 +133,11 @@ export default function Recherche() {
           aria-pressed={dictee.actif}
           className={`pointer-events-auto inline-flex h-24 w-24 items-center justify-center rounded-full border-4 border-poste-jaune text-white shadow-lg active:scale-95 disabled:opacity-40 ${
             dictee.actif ? "bg-red-600" : "bg-poste-bleu"
-          } ${dictee.ecoute ? "animate-pulse" : ""}`}
+          } ${dictee.ecoute ? "animate-pulse" : ""
+          }`}
         >
-          <svg
-            viewBox="0 0 24 24"
-            className="h-11 w-11"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            aria-hidden
-          >
-            <rect
-              x="9"
-              y="3"
-              width="6"
-              height="11"
-              rx="3"
-              fill="currentColor"
-            />
+          <svg viewBox="0 0 24 24" className="h-11 w-11" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+            <rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" />
             <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
           </svg>
         </button>

@@ -1,6 +1,7 @@
 // Convertit data/tournees.xlsx en data/tournees.json (lancé avant "dev" et "build").
 // Colonnes : A code postal, B ville, C voie, D numéro de tournée.
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
+import { strFromU8, unzipSync } from "fflate";
 import { readSheet } from "read-excel-file/node";
 
 const [, ...rows] = await readSheet("data/tournees.xlsx");
@@ -40,6 +41,13 @@ if (erreurs.length || !lignes.length) {
 if (sansTournee.length) {
   console.warn(`Attention, tournée non renseignée :\n${sansTournee.join("\n")}`);
 }
+
+// Date du dernier enregistrement, lue dans le fichier Excel lui-même
+// (la date du fichier sur le disque change à chaque copie ou déploiement).
+const proprietes = unzipSync(await readFile("data/tournees.xlsx"))["docProps/core.xml"];
+const date = proprietes && strFromU8(proprietes).match(/<dcterms:modified[^>]*>([^<]+)</)?.[1];
+if (!date) console.warn("Attention : date introuvable dans le fichier Excel.");
+await writeFile("data/base.json", JSON.stringify({ date: date ?? null }) + "\n");
 
 await writeFile("data/tournees.json", JSON.stringify(lignes, null, 2) + "\n");
 console.log(`${lignes.length} lignes importées.`);
