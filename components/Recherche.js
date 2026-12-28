@@ -98,7 +98,11 @@ export default function Recherche() {
           <div className="space-y-3">
             <Retour onRetour={retour} />
             {suggestions.length ? (
-              <Choix elements={suggestions} onChoisir={afficher} />
+              <Choix
+                elements={suggestions}
+                onChoisir={afficher}
+                numero={Number(saisie.match(/(?<!\d)\d{1,4}(?!\d)/)?.[0] ?? NaN) || null}
+              />
             ) : (
               <p className="py-6 text-center text-slate-500">
                 Aucune suggestion. Validez avec la touche Recherche du clavier.

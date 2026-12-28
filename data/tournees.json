@@ -27,13 +27,13 @@
     "cp": "25110",
     "ville": "AUTECHAUX",
     "voie": "",
-    "tournee": "9705"
+    "tournee": "9703"
   },
   {
     "cp": "25680",
     "ville": "AVILLEY",
     "voie": "",
-    "tournee": "9711"
+    "tournee": "9705"
   },
   {
     "cp": "25640",
@@ -63,19 +63,19 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "ABBAYE (Place)",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "ABBAYE (Rue)",
-    "tournee": "9701"
+    "voie": "ABBAYES (Rue)",
+    "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "AFN (anciens)",
-    "tournee": "9701"
+    "tournee": "9703"
   },
   {
     "cp": "25110",
@@ -87,7 +87,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "ANROZ",
-    "tournee": "9701"
+    "tournee": "9708"
   },
   {
     "cp": "25110",
@@ -99,7 +99,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "AUBRAC",
-    "tournee": "9701"
+    "tournee": "9703"
   },
   {
     "cp": "25110",
@@ -135,13 +135,13 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "BELVEDERE",
-    "tournee": "9702"
+    "tournee": "9706"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "BERNARD",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
@@ -177,7 +177,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "BOUGEOT",
-    "tournee": "9703"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
@@ -242,7 +242,7 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "BUTTERLIN (reste n°)",
+    "voie": "BUTTERLIN",
     "tournee": "9708"
   },
   {
@@ -255,49 +255,49 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CHAILLE",
-    "tournee": "9701"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
-    "voie": "CHAMARS",
     "tournee": "9703"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "CHAMPARD",
+    "voie": "CHAMARS",
     "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "CHAMPVANS",
+    "voie": "CHAMPARD",
     "tournee": "9702"
+  },
+  {
+    "cp": "25110",
+    "ville": "BAUME LES DAMES",
+    "voie": "CHAMPVANS",
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CHAPITRE",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CHARDONNERETS",
-    "tournee": "9705"
+    "tournee": "9708"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CHARMILLES",
-    "tournee": "9702"
+    "tournee": "9706"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CHESNOY",
-    "tournee": "9705"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
@@ -315,54 +315,54 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CITE",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CIZOLE",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CLAUDEL",
-    "tournee": "9704"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CLEMENT",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "COMBES",
-    "tournee": "9702"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "COTEAUX",
+    "tournee": "9703"
+  },
+  {
+    "cp": "25110",
+    "ville": "BAUME LES DAMES",
+    "voie": "BASSE COUR",
     "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "COUR (basse)",
+    "voie": "MI COUR (12)",
     "tournee": "9702"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "COUR (mi) n°12",
-    "tournee": "9701"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
-    "voie": "COUR (mi) reste n°",
+    "voie": "MI COUR",
     "tournee": "9704"
   },
   {
@@ -381,25 +381,25 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CROISIERE",
-    "tournee": "9707"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CROSSETIN",
-    "tournee": "9702"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CROYOT",
-    "tournee": "9706"
+    "tournee": "9708"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "CUDE",
-    "tournee": "9701"
+    "tournee": "9703"
   },
   {
     "cp": "25110",
@@ -483,7 +483,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "FONTAINE",
-    "tournee": "9702"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
@@ -537,7 +537,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GARENNE",
-    "tournee": "9709"
+    "tournee": "9708"
   },
   {
     "cp": "25110",
@@ -549,19 +549,19 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GILEBARDE",
-    "tournee": "9701"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GLYCINES",
-    "tournee": "9703"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GONDE",
-    "tournee": "9701"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
@@ -579,19 +579,19 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GRAPPESAUTE",
-    "tournee": "9703"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GRENIER",
-    "tournee": "9705"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "GROTTES",
-    "tournee": "9701"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
@@ -608,20 +608,20 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "HELVETIE (reste n°)",
+    "voie": "HELVETIE",
     "tournee": "9703"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "HUGON",
-    "tournee": "9701"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "INDUSTRIE",
-    "tournee": "9702"
+    "tournee": "9708"
   },
   {
     "cp": "25110",
@@ -633,25 +633,25 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "JONQUILLES",
-    "tournee": "9704"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "JOSEPH",
-    "tournee": "9701"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "JOURNAUX",
-    "tournee": "9701"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "JUIFS",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
@@ -668,38 +668,38 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "LECUYER (1+3)",
+    "voie": "LECUYER (1 à 3 et 2 à 8)",
+    "tournee": "9705"
+  },
+  {
+    "cp": "25110",
+    "ville": "BAUME LES DAMES",
+    "voie": "LECUYER",
     "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "LECUYER (reste n°)",
-    "tournee": "9708"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
     "voie": "LEVRAULT",
-    "tournee": "9703"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "LIBELLULES",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "LIBERATION",
-    "tournee": "9703"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "LIGIER",
-    "tournee": "9702"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
@@ -711,19 +711,19 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "LOI",
-    "tournee": "9707"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "LOMBARDS",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "LONOT",
-    "tournee": "9702"
+    "tournee": "9705"
   },
   {
     "cp": "25110",
@@ -741,7 +741,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "MANDELA",
-    "tournee": "9701"
+    "tournee": "9703"
   },
   {
     "cp": "25110",
@@ -753,7 +753,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "MARTEL",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
@@ -765,7 +765,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "MAURIN",
-    "tournee": "9701"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
@@ -777,24 +777,24 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "MISSION",
-    "tournee": "9701"
+    "tournee": "9705"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "place MOULIN",
-    "tournee": "9707"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "rue MOULIN",
-    "tournee": "9703"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "MURS (sauf n°10 en 03)",
+    "voie": "MURS (sauf n°10 en 9703)",
     "tournee": "9701"
   },
   {
@@ -813,7 +813,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "NOVARETS",
-    "tournee": "9701"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
@@ -842,7 +842,7 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "PERGAUD (reste n°)",
+    "voie": "PERGAUD",
     "tournee": "9707"
   },
   {
@@ -860,7 +860,7 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "PIRATES (13 en 06)",
+    "voie": "PIRATES",
     "tournee": "9702"
   },
   {
@@ -879,7 +879,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "POIGNAND",
-    "tournee": "9701"
+    "tournee": "9705"
   },
   {
     "cp": "25110",
@@ -896,31 +896,7 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "PRAIRIE (1 à 13)",
-    "tournee": "9701"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
-    "voie": "PRAIRIE (n°2)",
-    "tournee": "9701"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
-    "voie": "PRAIRIE (6 à 20 sauf n°18 en 09)",
-    "tournee": "9701"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
-    "voie": "PRAIRIE (15 à 27 B)",
-    "tournee": "9701"
-  },
-  {
-    "cp": "25110",
-    "ville": "BAUME LES DAMES",
-    "voie": "PRAIRIE (reste n°)",
+    "voie": "PRAIRIE",
     "tournee": "9701"
   },
   {
@@ -975,7 +951,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "RICHE",
-    "tournee": "9705"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
@@ -992,7 +968,7 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "ROUGEMONT (rte)",
+    "voie": "ROUGEMONT (route)",
     "tournee": "9705"
   },
   {
@@ -1011,7 +987,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "RUE (Grande)",
-    "tournee": "9702"
+    "tournee": "9701"
   },
   {
     "cp": "25110",
@@ -1106,13 +1082,13 @@
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "TENNIS (n°1 à 25)",
+    "voie": "TENNIS (1 à 25)",
     "tournee": "9703"
   },
   {
     "cp": "25110",
     "ville": "BAUME LES DAMES",
-    "voie": "TENNIS (reste n°)",
+    "voie": "TENNIS",
     "tournee": "9701"
   },
   {
@@ -1143,7 +1119,7 @@
     "cp": "25110",
     "ville": "BAUME LES DAMES",
     "voie": "VEIL",
-    "tournee": "9701"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
@@ -1191,25 +1167,31 @@
     "cp": "25640",
     "ville": "BLARIANS",
     "voie": "",
-    "tournee": "9705"
+    "tournee": "9711"
   },
   {
     "cp": "25680",
     "ville": "BONNAL",
     "voie": "",
-    "tournee": "9709"
+    "tournee": "9705"
   },
   {
     "cp": "25640",
     "ville": "BRAILLANS",
+    "voie": "",
+    "tournee": "9709"
+  },
+  {
+    "cp": "25340",
+    "ville": "BRANNE",
     "voie": "",
     "tournee": "9707"
   },
   {
     "cp": "25340",
     "ville": "BRANNE",
-    "voie": "",
-    "tournee": "9704"
+    "voie": "ABREUVOIR",
+    "tournee": "9706"
   },
   {
     "cp": "25640",
@@ -1219,7 +1201,7 @@
   },
   {
     "cp": "25110",
-    "ville": "BRETIGNEY BOTRE DAME",
+    "ville": "BRETIGNEY NOTRE DAME",
     "voie": "",
     "tournee": "9702"
   },
@@ -1255,33 +1237,39 @@
   },
   {
     "cp": "25340",
-    "ville": "CLERVAL (n°2 à 404 grande voie en 08)",
+    "ville": "CLERVAL",
     "voie": "",
+    "tournee": "9707"
+  },
+  {
+    "cp": "25340",
+    "ville": "CLERVAL",
+    "voie": "GRANDE VOIE (2 à 404)",
+    "tournee": "9707"
+  },
+  {
+    "cp": "25340",
+    "ville": "CLERVAL",
+    "voie": "RENAUD (21)",
     "tournee": "9708"
   },
   {
     "cp": "25340",
-    "ville": "CLERVAL (n°21 Renaud en 08)",
-    "voie": "",
+    "ville": "CLERVAL",
+    "voie": "CHAPELLE",
     "tournee": "9706"
-  },
-  {
-    "cp": "25340",
-    "ville": "CLERVAL (sauf chapelle en 10)",
-    "voie": "",
-    "tournee": "9707"
   },
   {
     "cp": "25640",
     "ville": "CORCELLE MIESLOT",
     "voie": "",
-    "tournee": "9711"
+    "tournee": "9710"
   },
   {
     "cp": "25340",
     "ville": "CROSEY LE GRAND",
     "voie": "",
-    "tournee": "9710"
+    "tournee": "9706"
   },
   {
     "cp": "25340",
@@ -1308,16 +1296,22 @@
     "tournee": "9702"
   },
   {
+    "cp": "25110",
+    "ville": "CUSANCE",
+    "voie": "MONT MILLOT",
+    "tournee": "9706"
+  },
+  {
     "cp": "25340",
     "ville": "CUSE ET ADRISANS",
     "voie": "",
-    "tournee": "9706"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "DAMMARTIN LES TEMPLIERS",
     "voie": "",
-    "tournee": "9704"
+    "tournee": "9702"
   },
   {
     "cp": "25110",
@@ -1329,13 +1323,13 @@
     "cp": "25640",
     "ville": "FLAGEY RIGNEY",
     "voie": "",
-    "tournee": "9702"
+    "tournee": "9711"
   },
   {
     "cp": "25340",
     "ville": "FONTAINE LES CLERVAL",
     "voie": "",
-    "tournee": "9711"
+    "tournee": "9708"
   },
   {
     "cp": "25340",
@@ -1347,7 +1341,7 @@
     "cp": "25110",
     "ville": "FONTENOTTE",
     "voie": "",
-    "tournee": "9708"
+    "tournee": "9703"
   },
   {
     "cp": "25110",
@@ -1359,67 +1353,79 @@
     "cp": "25640",
     "ville": "GERMONDANS",
     "voie": "",
-    "tournee": "9703"
+    "tournee": "9711"
   },
   {
     "cp": "25340",
     "ville": "GLAINANS",
     "voie": "",
-    "tournee": "9711"
+    "tournee": "9706"
   },
   {
     "cp": "25340",
     "ville": "GONDENANS LES MOULINS",
     "voie": "",
-    "tournee": "9706"
+    "tournee": "9704"
   },
   {
     "cp": "25340",
     "ville": "GONDENANS MONTBY",
     "voie": "",
+    "tournee": "9708"
+  },
+  {
+    "cp": "25340",
+    "ville": "GOUHELANS",
+    "voie": "",
     "tournee": "9704"
   },
   {
     "cp": "25340",
-    "ville": "GOUHELANS (sauf 4 route de Romain en 04)",
-    "voie": "",
-    "tournee": "9708"
+    "ville": "GOUHELANS",
+    "voie": "ROMAIN (4)",
+    "tournee": "9705"
   },
   {
     "cp": "25110",
     "ville": "GROSBOIS",
     "voie": "",
-    "tournee": "9704"
+    "tournee": "9703"
   },
   {
     "cp": "25110",
     "ville": "GUILLON LES BAINS",
     "voie": "",
-    "tournee": "9705"
+    "tournee": "9702"
   },
   {
     "cp": "25340",
     "ville": "HUANNE MONTMARTIN",
     "voie": "",
-    "tournee": "9703"
+    "tournee": "9704"
   },
   {
     "cp": "25110",
     "ville": "HYEVRE MAGNY",
     "voie": "",
-    "tournee": "9702"
+    "tournee": "9706"
   },
   {
     "cp": "25110",
-    "ville": "HYEVRE PAROISSE (sauf maison rouge en 10)",
+    "ville": "HYEVRE PAROISSE",
     "voie": "",
-    "tournee": "9704"
+    "tournee": "9707"
+  },
+  {
+    "cp": "25110",
+    "ville": "HYEVRE PAROISSE",
+    "voie": "MAISON ROUGE",
+    "tournee": "9706"
   },
   {
     "cp": "25640",
     "ville": "LA BRETENIERE",
     "voie": "",
-    "tournee": "9706"
+    "tournee": "9711"
   },
   {
     "cp": "25640",
@@ -1443,13 +1449,13 @@
     "cp": "25640",
     "ville": "L'ECOUVOTTE",
     "voie": "",
-    "tournee": "9706"
+    "tournee": "9711"
   },
   {
     "cp": "25340",
     "ville": "L'HOPITAL SAINT LIEFFROY",
     "voie": "",
-    "tournee": "9707"
+    "tournee": "9708"
   },
   {
     "cp": "25110",
@@ -1473,13 +1479,13 @@
     "cp": "25340",
     "ville": "MESANDANS",
     "voie": "",
-    "tournee": "9705"
+    "tournee": "9704"
   },
   {
     "cp": "25680",
     "ville": "MONDON",
     "voie": "",
-    "tournee": "9704"
+    "tournee": "9705"
   },
   {
     "cp": "25680",
@@ -1533,43 +1539,55 @@
     "cp": "25340",
     "ville": "PAYS DE CLERVAL CHAUX",
     "voie": "",
+    "tournee": "9706"
+  },
+  {
+    "cp": "25340",
+    "ville": "PAYS DE CLERVAL CLERVAL",
+    "voie": "",
+    "tournee": "9707"
+  },
+  {
+    "cp": "25340",
+    "ville": "PAYS DE CLERVAL CLERVAL",
+    "voie": "GRANDE VOIE (2 à 404)",
+    "tournee": "9707"
+  },
+  {
+    "cp": "25340",
+    "ville": "PAYS DE CLERVAL CLERVAL",
+    "voie": "RENAUD (21)",
     "tournee": "9708"
   },
   {
     "cp": "25340",
-    "ville": "PAYS DE CLERVAL CLERVAL (n°2 à 404 grande voie en 08)",
-    "voie": "",
-    "tournee": "9707"
-  },
-  {
-    "cp": "25340",
-    "ville": "PAYS DE CLERVAL CLERVAL (n°21 Renaud en 08)",
-    "voie": "",
-    "tournee": "9707"
-  },
-  {
-    "cp": "25340",
-    "ville": "PAYS DE CLERVAL CLERVAL (sauf chapelle en 10)",
-    "voie": "",
+    "ville": "PAYS DE CLERVAL CLERVAL",
+    "voie": "CHAPELLE",
     "tournee": "9706"
   },
   {
     "cp": "25340",
     "ville": "PAYS DE CLERVAL SANTOCHE",
     "voie": "",
-    "tournee": "9706"
+    "tournee": "9707"
   },
   {
     "cp": "25340",
     "ville": "POMPIERRE SUR DOUBS",
     "voie": "",
-    "tournee": "9705"
+    "tournee": "9707"
   },
   {
     "cp": "25110",
     "ville": "PONT LES MOULINS",
     "voie": "",
-    "tournee": "9704"
+    "tournee": "9702"
+  },
+  {
+    "cp": "25110",
+    "ville": "PONT LES MOULINS",
+    "voie": "LA LAVAINE",
+    "tournee": "9706"
   },
   {
     "cp": "25640",
@@ -1621,7 +1639,7 @@
   },
   {
     "cp": "25340",
-    "ville": "ROUGEMONT (sauf carotte - granges, lavoir - pré neuf, st hilaire-st martin)",
+    "ville": "ROUGEMONT",
     "voie": "",
     "tournee": "9705"
   },
@@ -1695,7 +1713,7 @@
     "cp": "25340",
     "ville": "TOURNEDOZ",
     "voie": "",
-    "tournee": "9704"
+    "tournee": "9706"
   },
   {
     "cp": "25680",
@@ -1713,7 +1731,7 @@
     "cp": "25340",
     "ville": "UZELLE",
     "voie": "",
-    "tournee": "9706"
+    "tournee": "9708"
   },
   {
     "cp": "25640",
@@ -1731,7 +1749,7 @@
     "cp": "25110",
     "ville": "VERGRANNE",
     "voie": "",
-    "tournee": "9707"
+    "tournee": "9708"
   },
   {
     "cp": "25110",

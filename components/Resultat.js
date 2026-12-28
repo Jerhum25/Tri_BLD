@@ -3,19 +3,19 @@ import { choisir } from "@/lib/search";
 
 const initiale = ({ ville, ligne }) => (ligne?.base || ville.nom).normalize("NFD")[0].toUpperCase();
 
-export function Choix({ elements, onChoisir }) {
+export function Choix({ elements, onChoisir, numero = null, precision = false }) {
   return (
     <ul className="space-y-2">
       {elements.map(({ ville, ligne }) => (
         <li key={`${ville.nom}|${ligne?.nom}|${ligne?.note}|${ligne?.tournee}`}>
           <button
             type="button"
-            onClick={() => onChoisir(choisir(ville, ligne))}
+            onClick={() => onChoisir(choisir(ville, ligne, numero, precision))}
             className="flex min-h-14 w-full items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-left active:bg-poste-jaune/30"
           >
             <span>
               <span className="block font-semibold text-poste-bleu">
-                {ligne?.nom || ligne?.note || ville.nom}
+                {ligne?.libelle || ligne?.nom || ligne?.note || ville.nom}
               </span>
               <span className="block text-sm text-slate-500">
                 {ligne ? `${ville.nom} · ${ville.cp}` : ville.cp}
@@ -30,7 +30,7 @@ export function Choix({ elements, onChoisir }) {
 }
 
 // Longue liste (voies d'une ville, villes d'un code postal) : accès par initiale.
-function Liste({ elements, onChoisir }) {
+function Liste({ elements, ...choix }) {
   const [lettre, setLettre] = useState(null);
   const lettres = [...new Set(elements.map(initiale))];
   const visibles = elements.filter((e) => !lettre || initiale(e) === lettre);
@@ -53,7 +53,7 @@ function Liste({ elements, onChoisir }) {
           ))}
         </div>
       )}
-      <Choix elements={visibles} onChoisir={onChoisir} />
+      <Choix elements={visibles} {...choix} />
     </>
   );
 }
@@ -81,7 +81,7 @@ export default function Resultat({ resultat, onChoisir, onRetour }) {
   }
 
   if (resultat.statut === "trouve") {
-    const { ville, voie, note, tournee, approx } = resultat;
+    const { ville, voie, note, tournee, approx, regle } = resultat;
     return (
       <section className="overflow-hidden rounded-2xl bg-white shadow-md">
         <div className="bg-poste-bleu px-4 py-3 text-center text-white">
@@ -102,6 +102,9 @@ export default function Resultat({ resultat, onChoisir, onRetour }) {
             <p className="text-3xl font-black text-red-700">Non renseignée</p>
           )}
         </div>
+        {regle && regle !== voie?.base && (
+          <p className="border-t border-slate-200 px-4 py-2 text-center text-sm text-slate-500">Ligne du fichier : {regle}</p>
+        )}
         {approx && (
           <p className="border-t border-amber-200 bg-amber-50 px-4 py-2 text-center text-sm text-amber-900">
             Nom reconnu approximativement : vérifiez la ville{voie ? " et la voie" : ""}.
@@ -135,6 +138,7 @@ export default function Resultat({ resultat, onChoisir, onRetour }) {
           key={ville.nom}
           elements={ville.voies.map((ligne) => ({ ville, ligne }))}
           onChoisir={onChoisir}
+          numero={resultat.numero}
         />
       </section>
     );
@@ -145,8 +149,10 @@ export default function Resultat({ resultat, onChoisir, onRetour }) {
       <section className="space-y-3">
         <Retour onRetour={onRetour} />
         <p className="text-lg font-bold text-poste-bleu">
-          {resultat.code
-            ? `Code postal ${resultat.code} : quelle ville ?`
+          {resultat.precision && resultat.numero != null
+            ? `N° ${resultat.numero} : quelle ligne s'applique ?`
+            : resultat.code
+              ? `Code postal ${resultat.code} : quelle ville ?`
             : resultat.precision
               ? "Précisez :"
               : "Vouliez-vous dire… ?"}
@@ -157,7 +163,13 @@ export default function Resultat({ resultat, onChoisir, onRetour }) {
           </p>
         )}
         {resultat.phrase && <p className="text-sm text-slate-500">Entendu ou saisi : « {resultat.phrase} »</p>}
-        <Liste key={resultat.code} elements={resultat.choix} onChoisir={onChoisir} />
+        <Liste
+          key={resultat.code}
+          elements={resultat.choix}
+          onChoisir={onChoisir}
+          numero={resultat.numero}
+          precision={resultat.precision}
+        />
       </section>
     );
   }
